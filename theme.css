@@ -1,0 +1,5 @@
+:root { --accent: #f28c28; --accent2: #ffb86b; --accent3: #ff7a59; --bg: #150d08; --glow: 242,140,40; }
+/* Tailwise phone frames are 1306 x 2722 */
+.device { aspect-ratio: 1306 / 2722; }
+.device.watch { aspect-ratio: 416 / 496; }
+.device.wide img.round { border-radius: 26px; }
